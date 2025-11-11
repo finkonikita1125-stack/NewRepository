@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mtzkit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f09a98650f7a41aee8d69d7d47c147c3e160c985")]
 [assembly: System.Reflection.AssemblyProductAttribute("mtzkit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mtzkit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\bin\Debug\net8.0\mtzkit.exe
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\bin\Debug\net8.0\mtzkit.deps.json
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\bin\Debug\net8.0\mtzkit.runtimeconfig.json
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\bin\Debug\net8.0\mtzkit.dll
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\bin\Debug\net8.0\mtzkit.pdb
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.AssemblyInfoInputs.cache
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.AssemblyInfo.cs
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.csproj.CoreCompileInputs.cache
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.sourcelink.json
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.dll
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\refint\mtzkit.dll
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.pdb
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\mtzkit.genruntimeconfig.cache
+C:\Users\Nikita\OneDrive\Desktop\Новая папка (3)\mtzkit\mtzkit\obj\Debug\net8.0\ref\mtzkit.dll
